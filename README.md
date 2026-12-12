@@ -26,6 +26,17 @@ stratdice \
   --fold fold5
 ```
 
+## Associated Publications
+
+This stratified Dice evaluation workflow was used across the following peer-reviewed publications, conference proceedings, and preprints:
+
+- **ISMRM 2022 Joint Annual Meeting Proceedings**, Abstract #3201 (2022) — [ISMRM Archive](https://archive.ismrm.org/2022/3201.html)
+- **Deep Learning Framework for Liver Segmentation from T1-Weighted MRI Images**, *Sensors* 23(21), 8890 (2023) — [PubMed Central (PMC10650219)](https://pmc.ncbi.nlm.nih.gov/articles/PMC10650219/)
+- **A Deep Learning-Based Automatic Segmentation and 3D Visualization Technique for Intracranial Hemorrhage Detection Using Computed Tomography Images**, *Diagnostics* 13(15), 2537 (2023) — [MDPI Article](https://www.mdpi.com/2075-4418/13/15/2537)
+- **A Comparative Study of Decoders for Liver and Tumor Segmentation Using a Self-ONN-Based Cascaded Framework**, *Diagnostics* 14(23), 2761 (2024) — [MDPI Article](https://www.mdpi.com/2075-4418/14/23/2761)
+- **Self-CephaloNet: A Two-Stage Novel Framework Using Operational Neural Network for Cephalometric Analysis**, *Neural Computing and Applications* 37, 9777–9805 (2025) — [Springer Article](https://link.springer.com/article/10.1007/s00521-025-11097-6)
+- **An Automated Multimodal Glaucoma Detection Framework Using ViT and a Stacking-Based Ensemble**, *arXiv:2607.02692* (2026) — [arXiv Preprint](https://arxiv.org/abs/2607.02692)
+
 ## License
 
 MIT License — free to use, modify, and redistribute. See [LICENSE](LICENSE).
